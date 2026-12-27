@@ -2,6 +2,8 @@
 
 list, resume, delete or start Claude Code sessions in the current folder
 
+![cc-session demo](docs/demo.gif)
+
 ```
 npm i -g @gitcodepublic/cc-session
 cd your-project
