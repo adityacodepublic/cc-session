@@ -2,7 +2,7 @@
 
 list, resume, delete or start Claude Code sessions in the current folder
 
-![cc-session demo](docs/demo.gif)
+![cc-session demo](https://raw.githubusercontent.com/adityacodepublic/cc-session/master/docs/demo.gif)
 
 ```
 npm i -g @gitcodepublic/cc-session

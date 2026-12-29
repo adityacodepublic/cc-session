@@ -1,11 +1,15 @@
 {
   "name": "@gitcodepublic/cc-session",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Keyboard picker to list, resume, delete or start Claude Code sessions in the current folder",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/adityacodepublic/cc-session.git"
+  },
+  "homepage": "https://github.com/adityacodepublic/cc-session#readme",
+  "bugs": {
+    "url": "https://github.com/adityacodepublic/cc-session/issues"
   },
   "bin": {
     "ccs": "bin/ccs.js"
