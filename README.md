@@ -1,5 +1,7 @@
 # cc-session
 
+[![npm version](https://img.shields.io/npm/v/%40gitcodepublic%2Fcc-session?logo=npm)](https://www.npmjs.com/package/@gitcodepublic/cc-session)
+
 Keyboard picker to list, resume, delete, or start Claude Code sessions in the current folder.
 
 ![cc-session demo](https://raw.githubusercontent.com/adityacodepublic/cc-session/master/docs/demo.gif)
